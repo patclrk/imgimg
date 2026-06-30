@@ -1,0 +1,35 @@
+# Rust build artifacts
+/target
+
+# Distributable binaries / archives (rebuilt from source)
+/dist/imgimg/imgimg
+/dist/*.tar.gz
+
+# Backup / lockfile noise
+**/*.rs.bk
+*.pdb
+
+# SQLite databases produced at runtime
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env

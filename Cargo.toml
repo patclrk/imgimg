@@ -1,0 +1,20 @@
+[package]
+name = "imgimg"
+version = "0.1.0"
+edition = "2021"
+description = "Find and relocate perceptual-duplicate images"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+image = "0.25"
+image_hasher = "3.0"
+rusqlite = { version = "0.32", features = ["bundled"] }
+walkdir = "2.5"
+anyhow = "1.0"
+chrono = "0.4"
+indicatif = "0.17"
+rayon = "1.10"
+
+[profile.release]
+opt-level = 3
